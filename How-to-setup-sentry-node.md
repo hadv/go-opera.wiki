@@ -1,4 +1,4 @@
-From the opera version https://github.com/Fantom-foundation/go-opera/tree/release/txtracing/1.1.1-rc.2, we introduce the two new command options to support the sentry node.
+From the opera version https://github.com/Fantom-foundation/go-opera/tree/release/1.1.2-rc.2, we introduce the two new command options to support the sentry node.
 
 Basically, the sentry node will allow node operator to protect the private rpc/validator node from the external network, it only sync the data via public sentry node. We can understand that the private rpc/validator node will only peer with one or more specific sentry node. This document will guide a simple steps to setup for one sentry node and one rpc node.
 
