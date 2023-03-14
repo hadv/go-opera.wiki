@@ -1,6 +1,6 @@
 From the opera version [1.1.2-rc.6](https://github.com/Fantom-foundation/go-opera/tree/release/1.1.2-rc.6), we introduce the command options to support the sentry node.
 
-Basically, the sentry node will allow node operator to protect the private rpc/validator node from the external network, it only sync the data via public sentry node. We can understand that the private rpc/validator node will only peer with one or more specific sentry node. This document will guide a simple steps to setup for one sentry node and one rpc node.
+Basically, the sentry node will allow node operator to protect their private rpc/validator nodes from the external network, it only sync data via sentry node. We can understand that private rpc/validator nodes will only peer with one or more specific sentry nodes. This document will guide a simple steps to setup for one sentry node and one rpc node.
 
 
 1. Collect the IP address of the sentry nodes via cloud service or running this cmd `curl v4.ident.me` in the console, for instance `167.71.204.107`
